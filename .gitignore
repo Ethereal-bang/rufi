@@ -1,0 +1,15 @@
+# dependencies
+node_modules/
+
+# next
+apps/web/.next/
+
+# build
+apps/**/dist/
+
+# env
+**/.env*
+!.env.example
+
+# logs
+*.log
